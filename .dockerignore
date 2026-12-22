@@ -1,0 +1,11 @@
+.env*
+*.enc
+*.tmp
+data/
+accounts.txt
+account.json
+devices.json
+__pycache__/
+*.pyc
+.venv/
+.git/
